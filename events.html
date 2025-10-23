@@ -1,0 +1,61 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BrightLearn — Events</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">Bright<span>Learn</span></a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="events.html">Events</a>
+        <a href="contact.html" class="cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section container">
+    <h1 class="section-title">Events Calendar</h1>
+    <p class="lead">Navigate months and view upcoming events. Events are added dynamically using JavaScript.</p>
+    <div class="calendar-wrap">
+      <div class="calendar-nav">
+        <button id="prevMonth">◀ Prev</button>
+        <div id="month-year" style="font-weight:700"></div>
+        <button id="nextMonth">Next ▶</button>
+      </div>
+      <table class="calendar">
+        <thead>
+          <tr><th>Sun</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th></tr>
+        </thead>
+        <tbody id="calendar-body"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="footer-grid">
+      <div class="newsletter">
+        <h3>Subscribe to our newsletter</h3>
+        <form class="newsletter-form"><input type="email" placeholder="Your email" required> <button type="submit">Subscribe</button></form>
+      </div>
+      <div class="social">
+        <h3>Follow us</h3>
+        <div><a href="#">Facebook</a> · <a href="#">Twitter</a> · <a href="#">Instagram</a></div>
+      </div>
+      <div class="backtop">
+        <button id="backToTop" title="Back to top">↑ Top</button>
+      </div>
+    </div>
+    <div class="footer-note">Note: Each student must design their own layout separately (two different designs).</div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

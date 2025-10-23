@@ -1,0 +1,55 @@
+ 
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BrightLearn — Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">Bright<span>Learn</span></a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="events.html">Events</a>
+        <a href="contact.html" class="cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section container">
+    <h1 class="section-title">Contact Us</h1>
+    <p class="lead">Questions about courses, partnerships, or accessibility? Send us a message.</p>
+    <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks — we will contact you shortly!');">
+      <input type="text" name="name" placeholder="Your name" required>
+      <input type="email" name="email" placeholder="Email address" required>
+      <input type="text" name="subject" placeholder="Subject">
+      <textarea name="message" placeholder="Your message" required></textarea>
+      <button class="btn primary" style="grid-column:1/-1;justify-self:start">Send Message</button>
+    </form>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="footer-grid">
+      <div class="newsletter">
+        <h3>Subscribe to our newsletter</h3>
+        <form class="newsletter-form"><input type="email" placeholder="Your email" required> <button type="submit">Subscribe</button></form>
+      </div>
+      <div class="social">
+        <h3>Follow us</h3>
+        <div><a href="#">Facebook</a> · <a href="#">Twitter</a> · <a href="#">Instagram</a></div>
+      </div>
+      <div class="backtop">
+        <button id="backToTop" title="Back to top">↑ Top</button>
+      </div>
+    </div>
+    <div class="footer-note">Note: Each student must design their own layout separately (two different designs).</div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
